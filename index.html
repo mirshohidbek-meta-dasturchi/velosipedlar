@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14532d"><meta name="description" content="VeloOlam — har bir yo‘l uchun velosipedlar.">
+<title>VeloOlam — Har bir yo‘lning o‘z zavqi bor</title>
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css"></head>
+<body><header class="site-header"><div class="topbar">
+<a class="brand" href="#home"><span class="brand-mark">◉</span> Velo<span>Olam</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+<nav class="main-nav" id="mainNav" aria-label="Asosiy navigatsiya">
+<a href="#home">Bosh sahifa</a><a href="#products" data-filter="all">Barcha velosipedlar</a>
+<a href="#products" data-filter="mountain">Tog‘</a><a href="#products" data-filter="sport">Sport</a>
+<a href="#products" data-filter="city">Shahar</a><a href="#products" data-filter="kids">Bolalar</a>
+<a href="#products" data-filter="trike">3 g‘ildirakli</a><a href="#about">Biz haqimizda</a>
+</nav><div class="header-actions"><button id="themeToggle" class="icon-btn" aria-label="Rejimni almashtirish">☾</button><button id="cartOpen" class="cart-btn">Savatcha <b id="cartCount">0</b></button></div></div></header>
+<main id="home"><section class="hero"><div class="hero-copy"><p class="eyebrow">VELOOLAM • HARAKAT ERKINLIGI</p><h1>Har bir yo‘lning<br><em>o‘z zavqi bor!</em></h1>
+<p>Yangi manzillar sari ishonch bilan harakatlaning. O‘zingizga mos velosipedni VeloOlam bilan toping.</p>
+<div class="hero-actions"><a class="btn primary" href="#products" data-filter="all">Velosipedlarni ko‘rish</a><a class="btn ghost" href="#categories">Kategoriyalar</a></div>
+<div class="hero-stats"><span><strong>57</strong>ta model</span><span><strong>6</strong>kategoriya</span><span><strong>100%</strong>tanlov</span></div></div>
+<div class="hero-art"><div class="hero-circle"></div><img class="hero-bike" src="assets/images/photo_19_2026-12-02_20-42-44.jpg" alt="VeloOlam tog‘ velosipedi"><div class="floating-note">Ride your world <b>↗</b></div></div></section>
+<section class="section categories" id="categories"><div class="section-heading"><div><p class="eyebrow">O‘ZINGIZGA MOSINI TANLANG</p><h2>Kategoriyalar</h2></div><p>Har bir ehtiyoj uchun alohida tanlov.</p></div>
+<div class="category-grid">
+<button class="category-tile" data-filter="all"><span>🚲</span><b>Barchasi</b><small>57 model</small></button>
+<button class="category-tile" data-filter="mountain"><span>⛰️</span><b>Tog‘ velosipedlari</b><small>Off-road</small></button>
+<button class="category-tile" data-filter="sport"><span>🏁</span><b>Sport velosipedlari</b><small>Tezlik va dinamika</small></button>
+<button class="category-tile" data-filter="city"><span>🏙️</span><b>Shahar velosipedlari</b><small>Kundalik qulaylik</small></button>
+<button class="category-tile kid-tile" data-filter="kids"><span>🧒</span><b>Bolalar uchun</b><small>Faqat bolalar modellari</small></button>
+<button class="category-tile" data-filter="trike"><span>🛞</span><b>3 g‘ildirakli</b><small>Barqaror harakat</small></button>
+</div></section>
+<section class="section products-section" id="products"><div class="section-heading"><div><p class="eyebrow">VELOOLAM KATALOGI</p><h2 id="catalogTitle">Barcha velosipedlar</h2><p id="resultInfo" class="muted">57 ta mahsulot</p></div>
+<div class="tools"><input id="searchInput" type="search" placeholder="Velosiped qidirish..." aria-label="Mahsulot qidirish"><select id="sortSelect" aria-label="Saralash"><option value="default">Tavsiya etilgan</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option><option value="rating">Reyting bo‘yicha</option></select></div></div>
+<p id="activeFilter" class="active-filter" aria-live="polite"></p><div class="product-grid" id="productGrid"></div><div class="empty-state" id="emptyState" hidden>Bu kategoriyada hozircha mahsulot topilmadi.</div></section>
+<section class="kids-banner"><div><p class="eyebrow">KICHIK SAYOHATCHILAR UCHUN</p><h2>Bolalarning ilk<br>mustaqil sayohati.</h2><p>Bolalar bo‘limida faqat bolalar uchun ajratilgan modellar jamlangan.</p><button class="btn light" data-filter="kids">Bolalar velosipedlarini ko‘rish</button></div><img src="assets/images/photo_20_2026-12-02_20-42-44.jpg" alt="Bolalar uchun pushti velosiped"></section>
+<section class="section about" id="about"><p class="eyebrow">BIZ HAQIMIZDA</p><h2>Harakatni sevuvchilar uchun.</h2><p>VeloOlam — turli yo‘llar va yosh toifalari uchun velosipedlarni bir joyga jamlagan onlayn katalog. Barcha mahsulot rasmlari original arxivdan olindi. Narxlar va reytinglar namunaviy.</p></section></main>
+<footer><a class="brand" href="#home">◉ Velo<span>Olam</span></a><p>© 2026 VeloOlam. Barcha huquqlar himoyalangan.</p><a href="#products">Katalogga qaytish ↑</a></footer>
+<div class="overlay" id="overlay" hidden><aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="panel-head"><h2 id="cartTitle">Savatcha</h2><button id="cartClose" class="icon-btn" aria-label="Yopish">✕</button></div><div id="cartItems"></div><div class="cart-bottom"><div class="total-line"><span>Jami</span><strong id="cartTotal">0 so‘m</strong></div><button id="checkoutBtn" class="btn primary full">Buyurtma berish</button></div></aside></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="products.js"></script><script src="translations.js"></script><script src="cart.js"></script><script src="auth.js"></script><script src="checkout.js"></script><script src="script.js"></script></body></html>
